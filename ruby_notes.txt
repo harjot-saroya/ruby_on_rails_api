@@ -1,0 +1,10 @@
+RUBY NOTES:
+
+Best practice is to have rails running out of bin/rails ...
+
+Creating a component:
+
+bin/rails generate scaffold Post title:string body:text ...
+
+- Post can be replaced with the name of the component, will create CRUD for this whole component, id is already assumed so no need to add it
+- Will also create this table in the database automatically

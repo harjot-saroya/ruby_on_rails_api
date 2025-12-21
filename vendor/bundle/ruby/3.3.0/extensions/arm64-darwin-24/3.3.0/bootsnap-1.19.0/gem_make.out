@@ -1,0 +1,22 @@
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.19.0/ext/bootsnap
+/Users/harjot/.rbenv/versions/3.3.10/bin/ruby extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-izdnpz sitelibdir\=./.gem.20251221-49702-izdnpz clean
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-izdnpz sitelibdir\=./.gem.20251221-49702-izdnpz
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-izdnpz sitelibdir\=./.gem.20251221-49702-izdnpz install
+/usr/bin/install -c -m 0755 bootsnap.bundle ./.gem.20251221-49702-izdnpz/bootsnap
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-izdnpz sitelibdir\=./.gem.20251221-49702-izdnpz clean

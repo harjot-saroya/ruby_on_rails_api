@@ -1,0 +1,19 @@
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/erb-6.0.1/ext/erb/escape
+/Users/harjot/.rbenv/versions/3.3.10/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-fz1l7v sitelibdir\=./.gem.20251221-49702-fz1l7v clean
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-fz1l7v sitelibdir\=./.gem.20251221-49702-fz1l7v
+compiling escape.c
+linking shared-object erb/escape.bundle
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-fz1l7v sitelibdir\=./.gem.20251221-49702-fz1l7v install
+/usr/bin/install -c -m 0755 escape.bundle ./.gem.20251221-49702-fz1l7v/erb
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-fz1l7v sitelibdir\=./.gem.20251221-49702-fz1l7v clean

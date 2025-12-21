@@ -1,0 +1,19 @@
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+/Users/harjot/.rbenv/versions/3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-9k1bd9 sitelibdir\=./.gem.20251221-49702-9k1bd9 clean
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-9k1bd9 sitelibdir\=./.gem.20251221-49702-9k1bd9
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-9k1bd9 sitelibdir\=./.gem.20251221-49702-9k1bd9 install
+/usr/bin/install -c -m 0755 debug.bundle ./.gem.20251221-49702-9k1bd9/debug
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-9k1bd9 sitelibdir\=./.gem.20251221-49702-9k1bd9 clean

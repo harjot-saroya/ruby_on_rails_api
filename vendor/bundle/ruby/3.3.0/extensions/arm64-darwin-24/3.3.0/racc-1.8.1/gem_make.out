@@ -1,0 +1,18 @@
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+/Users/harjot/.rbenv/versions/3.3.10/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-1ycdp5 sitelibdir\=./.gem.20251221-49702-1ycdp5 clean
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-1ycdp5 sitelibdir\=./.gem.20251221-49702-1ycdp5
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-1ycdp5 sitelibdir\=./.gem.20251221-49702-1ycdp5 install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20251221-49702-1ycdp5/racc
+
+current directory: /Users/harjot/Desktop/ruby-api/ruby-api/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251221-49702-1ycdp5 sitelibdir\=./.gem.20251221-49702-1ycdp5 clean
